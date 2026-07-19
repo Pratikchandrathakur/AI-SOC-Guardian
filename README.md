@@ -1,5 +1,6 @@
 # Sentinel-Automator SOAR
 
+![Sentinel-Automator Console](./public/screenshot.png)
 A hyper-realistic, AI-driven **SOC-in-a-box** built on real Wazuh data structures and SOAR workflows. Demo-ready today, architected so the simulator layer can be replaced with a real Wazuh manager + EDR/firewall APIs tomorrow.
 
 > **Showcase project** — designed to be demoed to employers, professors, and reviewers. See [`docs/DEMO_SCRIPT.md`](./docs/DEMO_SCRIPT.md) for a 5-minute guided walkthrough.
