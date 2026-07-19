@@ -1,0 +1,10 @@
+# Sentinel-Automator SOAR
+
+> AI-driven SOC-in-a-Box modeled on real Wazuh data structures. Ingests events in Wazuh JSON shape, scores them with an AI anomaly + classifier pipeline, correlates alerts into incidents, and enables one-click containment with full audit trail.
+
+Sentinel-Automator is a Security Orchestration, Automation and Response (SOAR) platform that pairs a Wazuh-shape ingest pipeline with an investigator copilot, automated playbooks, and a streaming triage queue.
+
+## Pages
+
+- [Home](/): Product overview, capabilities, sample Wazuh ingest payload.
+- [Sign in](/login): Authentication for SOC analysts and managers.
