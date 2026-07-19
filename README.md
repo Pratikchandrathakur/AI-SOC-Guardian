@@ -1,6 +1,7 @@
 # Sentinel-Automator SOAR
 
-![Sentinel-Automator Console](./public/screenshot.png)
+<img width="1913" height="897" alt="image" src="https://github.com/user-attachments/assets/bf8f72f8-1b20-4a65-9da8-f3fcabe6106d" />
+
 A hyper-realistic, AI-driven **SOC-in-a-box** built on real Wazuh data structures and SOAR workflows. Demo-ready today, architected so the simulator layer can be replaced with a real Wazuh manager + EDR/firewall APIs tomorrow.
 
 > **Showcase project** — designed to be demoed to employers, professors, and reviewers. See [`docs/DEMO_SCRIPT.md`](./docs/DEMO_SCRIPT.md) for a 5-minute guided walkthrough.
@@ -51,3 +52,6 @@ React 19 · TanStack Start v1 · Vite 7 · TypeScript (strict) · Tailwind v4 ·
 ## License
 
 MIT — built as an educational/portfolio project. Not affiliated with Wazuh Inc.
+
+## Demo deployed link: lovable
+https://sentinel-spark-63.lovable.app/
